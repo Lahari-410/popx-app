@@ -1,0 +1,145 @@
+.signup-container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 48px 28px 40px;
+  background: #ffffff;
+  min-height: 844px;
+  overflow-y: auto;
+}
+
+.signup-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 28px;
+  line-height: 1.3;
+  letter-spacing: -0.3px;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-group {
+  position: relative;
+  border-radius: 8px;
+  padding: 14px 14px 10px;
+  background: #ffffff;
+}
+
+.input-group.required {
+  border: 1.5px solid #c084fc;
+}
+
+.input-group:not(.required) {
+  border: 1.5px solid #d0d0d0;
+}
+
+.input-label {
+  position: absolute;
+  top: -10px;
+  left: 12px;
+  background: #ffffff;
+  padding: 0 4px;
+  font-size: 11px;
+  font-weight: 500;
+  font-family: 'Poppins', sans-serif;
+}
+
+.required-label {
+  color: #c084fc;
+}
+
+.optional-label {
+  color: #9a9a9a;
+}
+
+.input-field {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #444;
+  font-family: 'Poppins', sans-serif;
+  background: transparent;
+}
+
+.input-field::placeholder {
+  color: #c0c0c0;
+}
+
+.radio-group {
+  padding: 4px 0;
+}
+
+.radio-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.radio-options {
+  display: flex;
+  gap: 24px;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #444;
+}
+
+.radio-option input[type='radio'] {
+  accent-color: #6c3bff;
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.btn-create {
+  width: 100%;
+  padding: 16px;
+  background: #6c3bff;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+  letter-spacing: 0.2px;
+  margin-top: 8px;
+}
+
+.btn-create:hover {
+  opacity: 0.9;
+}
+
+.btn-create:active {
+  transform: scale(0.98);
+}
+
+.signup-footer {
+  text-align: center;
+  font-size: 13px;
+  color: #888;
+  margin-top: 4px;
+}
+
+.link {
+  color: #6c3bff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.link:hover {
+  text-decoration: underline;
+}

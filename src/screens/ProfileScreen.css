@@ -1,0 +1,114 @@
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 32px 24px 40px;
+  background: #ffffff;
+  min-height: 844px;
+}
+
+.profile-heading {
+  font-size: 17px;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 24px;
+  letter-spacing: -0.2px;
+}
+
+.profile-card {
+  border: 1px solid #e8e8e8;
+  border-radius: 10px;
+  padding: 20px 18px;
+  margin-bottom: 16px;
+}
+
+.profile-user-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.avatar-wrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #ececec;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.edit-avatar-btn {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #6c3bff;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.edit-avatar-btn:hover {
+  background: #5a30e0;
+}
+
+.user-info {
+  flex: 1;
+}
+
+.user-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 4px;
+}
+
+.user-email {
+  font-size: 13px;
+  color: #888;
+}
+
+.profile-divider {
+  height: 1px;
+  background: #f0f0f0;
+  margin-bottom: 16px;
+}
+
+.profile-bio {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.7;
+}
+
+.btn-back {
+  margin-top: 16px;
+  padding: 12px 20px;
+  background: transparent;
+  color: #6c3bff;
+  border: 1.5px solid #6c3bff;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  align-self: flex-start;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.btn-back:hover {
+  background: #6c3bff;
+  color: #ffffff;
+}
